@@ -13,6 +13,9 @@
 - [Stream statistics](https://github.com/NickMagic25/swiftlight/wiki/Stream-statistics)
 - [Diagnostic exports](https://github.com/NickMagic25/swiftlight/wiki/Stream-diagnostic-exports)
 
+**Measuring**
+- [Benchmark kit (draft)](https://github.com/NickMagic25/swiftlight/wiki/Benchmark-kit)
+
 **Reference**
 - [Compatibility](https://github.com/NickMagic25/swiftlight/wiki/Compatibility)
 - [Licensing and distribution](https://github.com/NickMagic25/swiftlight/wiki/Dependency-licensing-and-distribution)

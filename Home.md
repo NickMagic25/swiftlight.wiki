@@ -10,6 +10,7 @@ New to Swiftlight on a Mac? Start with [Getting started on Mac](https://github.c
 - [PyroWave streaming](https://github.com/NickMagic25/swiftlight/wiki/PyroWave-streaming)
 - [Stream statistics](https://github.com/NickMagic25/swiftlight/wiki/Stream-statistics)
 - [Diagnostic exports](https://github.com/NickMagic25/swiftlight/wiki/Stream-diagnostic-exports)
+- [Benchmark kit (draft)](https://github.com/NickMagic25/swiftlight/wiki/Benchmark-kit)
 - [Compatibility](https://github.com/NickMagic25/swiftlight/wiki/Compatibility)
 - [Licensing and distribution](https://github.com/NickMagic25/swiftlight/wiki/Dependency-licensing-and-distribution)
 
