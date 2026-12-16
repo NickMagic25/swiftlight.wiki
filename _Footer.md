@@ -1,1 +1,1 @@
-This Wiki is generated from the user documentation in [NickMagic25/swiftlight](https://github.com/NickMagic25/swiftlight) at revision `d528f44b3d11`. Feature availability follows that revision; edit the repository Markdown to change it.
+These guides follow the source revisions linked on each page. Generated pages name their source in [NickMagic25/swiftlight](https://github.com/NickMagic25/swiftlight) and revision at the foot; the Benchmark kit page lists its draft sources under Source. Edit the corresponding repository Markdown to change a generated page.

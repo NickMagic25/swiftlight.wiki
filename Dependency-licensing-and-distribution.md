@@ -3,8 +3,11 @@ Swiftlight's existing repository LICENSE is GPL-3.0. This is a GPL source distri
 | Component | Source / version | License / notice |
 |---|---|---|
 | Swiftlight | this source tree | repository LICENSE, GPL-3.0 |
-| MoonlightAppleVideo | first-party `Packages/moonlight-apple-decoder/` source in this repository | [decoder LICENSE](https://github.com/NickMagic25/swiftlight/blob/d528f44b3d115a088b06162cb02ab8467a197474/Packages/moonlight-apple-decoder/LICENSE), GPL v3; local SwiftPM/CMake package |
-| 2026 Steam Controller input | [Nonary/moonlight-qt HID protocol and decoder](https://github.com/Nonary/moonlight-qt/tree/41784d6c09c79f0cf03aea57dcb3a7262916f47e/app/streaming/input/steamcontroller) | GPL-3.0-or-later. Swiftlight adapts the wire layout and mappings in Swift. |
+| MoonlightAppleVideo | first-party `Packages/moonlight-apple-decoder/` source in this repository | [decoder LICENSE](https://github.com/NickMagic25/swiftlight/blob/3f80da5872afd5eff075d416016b7491a3b715a8/Packages/moonlight-apple-decoder/LICENSE), GPL v3; local SwiftPM/CMake package |
+| 2026 Steam Controller input | [Nonary/moonlight-qt HID protocol and decoder](https://github.com/Nonary/moonlight-qt/tree/41784d6c09c79f0cf03aea57dcb3a7262916f47e/app/streaming/input/steamcontroller) | GPL-3.0-or-later. Swiftlight's controller package (`Packages/moonlight-apple-controllers`) adapts the report layout and mappings in Swift (`SteamControllerReport.swift`). |
+| 2026 Steam Controller features | [Nonary/moonlight-qt controller core, link and attributes](https://github.com/Nonary/moonlight-qt/tree/61cff94a0af7d3f2db7cb8819cba5f15e8619156/app/streaming/input/steamcontroller) | GPL-3.0-or-later. The controller package adapts the IMU, battery, haptic, settings, attribute and output-queue contracts in Swift (`SteamControllerFeatures.swift`). |
+| Steam Controller Bluetooth LE layout | [libsdl-org/SDL iOS HID backend](https://github.com/libsdl-org/SDL/blob/9a8de4ad52eb405b8a42fb15ed78b64d435c37e0/src/hidapi/ios/hid.m) | zlib. Used as a reference for the GATT service, characteristic and report-ID layout in `SteamControllerBLELink.swift` and `SteamControllerBluetoothCentral.swift`; no SDL code is copied or linked. |
+| GameController motion axes | [libsdl-org/SDL Apple joystick backend](https://github.com/libsdl-org/SDL/blob/9a8de4ad52eb405b8a42fb15ed78b64d435c37e0/src/joystick/apple/SDL_mfijoystick.m) | zlib. Used as a reference for the gyroscope and accelerometer axes, units and gyroscope requirement in the controller package (`GameControllerSensors` in `SteamControllerFeatures.swift`, `GameControllerDevices.swift`); no SDL code is copied or linked. |
 | Codec profile probe samples | Small encoded access units derived from Moonlight Qt's codec test samples; provenance retained with the decoder source | GPL v3, Moonlight Qt contributors; codec sample data only |
 | PyroWave (Swiftlight direct backend) | `56b007143b471def3e41d5e74d10f73dfc8c8df1` | [NickMagic25/pyrowave](https://github.com/NickMagic25/pyrowave), fork of Themaister/pyrowave; MIT; Swiftlight `Dependencies/pyrowave/LICENSE` |
 | PyroWave (standalone decoder backend) | `488564aa2b5ffca0377938c27a1b67fce817c5b9` | Same fork; MIT; `Packages/moonlight-apple-decoder/Dependencies/pyrowave/LICENSE` |
@@ -21,10 +24,10 @@ Its production Metal decoder is built by `CMetalPyrowave` and exposed through
 `CPyrowaveBridge`; the encoder and CLI experiment sources are excluded.
 Both app packaging paths copy its MIT notice to `Licenses/PyroWave.txt`; a
 missing submodule notice fails packaging. See
-[dependency maintenance](https://github.com/NickMagic25/swiftlight/blob/d528f44b3d115a088b06162cb02ab8467a197474/docs/dev/dependencies.md#direct-pyrowave-dependency).
+[dependency maintenance](https://github.com/NickMagic25/swiftlight/blob/3f80da5872afd5eff075d416016b7491a3b715a8/docs/dev/dependencies.md#direct-pyrowave-dependency).
 
 The existing replay fixture images are deterministically generated patterns created for this repository. Fixture manifests/provenance document encoders and commands. The small profile probe access units retain their separate Moonlight Qt source attribution and provenance. Encoder tooling is used only offline to prepare test media, never shipped as a decoder dependency.
 
 ---
 
-<sub>Generated from [`docs/licensing.md`](https://github.com/NickMagic25/swiftlight/blob/d528f44b3d115a088b06162cb02ab8467a197474/docs/licensing.md) at revision `d528f44b3d11`. Edit the repository source, not this page.</sub>
+<sub>Generated from [`docs/licensing.md`](https://github.com/NickMagic25/swiftlight/blob/3f80da5872afd5eff075d416016b7491a3b715a8/docs/licensing.md) at revision `3f80da5872af`. Edit the repository source, not this page.</sub>
