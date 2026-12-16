@@ -3,7 +3,7 @@ Swiftlight's existing repository LICENSE is GPL-3.0. This is a GPL source distri
 | Component | Source / version | License / notice |
 |---|---|---|
 | Swiftlight | this source tree | repository LICENSE, GPL-3.0 |
-| MoonlightAppleVideo | first-party `Packages/moonlight-apple-decoder/` source in this repository | [decoder LICENSE](https://github.com/NickMagic25/swiftlight/blob/3f80da5872afd5eff075d416016b7491a3b715a8/Packages/moonlight-apple-decoder/LICENSE), GPL v3; local SwiftPM/CMake package |
+| MoonlightAppleVideo | first-party `Packages/moonlight-apple-decoder/` source in this repository | [decoder LICENSE](https://github.com/NickMagic25/swiftlight/blob/92a5bfdace8c93d63b2e13b6373b203d0d89c641/Packages/moonlight-apple-decoder/LICENSE), GPL v3; local SwiftPM/CMake package |
 | 2026 Steam Controller input | [Nonary/moonlight-qt HID protocol and decoder](https://github.com/Nonary/moonlight-qt/tree/41784d6c09c79f0cf03aea57dcb3a7262916f47e/app/streaming/input/steamcontroller) | GPL-3.0-or-later. Swiftlight's controller package (`Packages/moonlight-apple-controllers`) adapts the report layout and mappings in Swift (`SteamControllerReport.swift`). |
 | 2026 Steam Controller features | [Nonary/moonlight-qt controller core, link and attributes](https://github.com/Nonary/moonlight-qt/tree/61cff94a0af7d3f2db7cb8819cba5f15e8619156/app/streaming/input/steamcontroller) | GPL-3.0-or-later. The controller package adapts the IMU, battery, haptic, settings, attribute and output-queue contracts in Swift (`SteamControllerFeatures.swift`). |
 | Steam Controller Bluetooth LE layout | [libsdl-org/SDL iOS HID backend](https://github.com/libsdl-org/SDL/blob/9a8de4ad52eb405b8a42fb15ed78b64d435c37e0/src/hidapi/ios/hid.m) | zlib. Used as a reference for the GATT service, characteristic and report-ID layout in `SteamControllerBLELink.swift` and `SteamControllerBluetoothCentral.swift`; no SDL code is copied or linked. |
@@ -17,17 +17,17 @@ Swiftlight's existing repository LICENSE is GPL-3.0. This is a GPL source distri
 | Opus | 1.5.2 | BSD-style COPYING in downloaded source; statically built, audio only |
 | OpenSSL | 3.6.4 | Apache-2.0 LICENSE.txt in downloaded source; statically built crypto |
 
-Bootstrap verifies pinned archive hashes before compilation. Preserve Opus/OpenSSL license copies when distributing the built app. The app bundle build copies notices into Resources. Apple system frameworks are linked through public SDKs. No FFmpeg, Qt, SDL, copied upstream client video decoder, software video decoder or alternative VideoToolbox path is linked into Swiftlight.
+Bootstrap verifies pinned archive hashes before compilation and stages the same OpenSSL build for the first-party host package (`Packages/moonlight-apple-host`), whose standalone `prepare-native.sh` uses the same pinned version and hash. Preserve Opus/OpenSSL license copies when distributing the built app. The app bundle build copies notices into Resources. Apple system frameworks are linked through public SDKs. No FFmpeg, Qt, SDL, copied upstream client video decoder, software video decoder or alternative VideoToolbox path is linked into Swiftlight.
 
 The direct PyroWave submodule references a published immutable fork commit.
 Its production Metal decoder is built by `CMetalPyrowave` and exposed through
 `CPyrowaveBridge`; the encoder and CLI experiment sources are excluded.
 Both app packaging paths copy its MIT notice to `Licenses/PyroWave.txt`; a
 missing submodule notice fails packaging. See
-[dependency maintenance](https://github.com/NickMagic25/swiftlight/blob/3f80da5872afd5eff075d416016b7491a3b715a8/docs/dev/dependencies.md#direct-pyrowave-dependency).
+[dependency maintenance](https://github.com/NickMagic25/swiftlight/blob/92a5bfdace8c93d63b2e13b6373b203d0d89c641/docs/dev/dependencies.md#direct-pyrowave-dependency).
 
 The existing replay fixture images are deterministically generated patterns created for this repository. Fixture manifests/provenance document encoders and commands. The small profile probe access units retain their separate Moonlight Qt source attribution and provenance. Encoder tooling is used only offline to prepare test media, never shipped as a decoder dependency.
 
 ---
 
-<sub>Generated from [`docs/licensing.md`](https://github.com/NickMagic25/swiftlight/blob/3f80da5872afd5eff075d416016b7491a3b715a8/docs/licensing.md) at revision `3f80da5872af`. Edit the repository source, not this page.</sub>
+<sub>Generated from [`docs/licensing.md`](https://github.com/NickMagic25/swiftlight/blob/92a5bfdace8c93d63b2e13b6373b203d0d89c641/docs/licensing.md) at revision `92a5bfdace8c`. Edit the repository source, not this page.</sub>
